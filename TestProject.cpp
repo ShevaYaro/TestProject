@@ -20,7 +20,7 @@ int main()
     cout << "what is your middle name?: \n";
     cin >> middleN;
 
-    cout << "Welcome " << name[0] << ". " << middleN[0] << ". " << lastN;
+    cout << "Welcome dear " << name[0] << ". " << middleN[0] << ". " << lastN;
 }
 
 
